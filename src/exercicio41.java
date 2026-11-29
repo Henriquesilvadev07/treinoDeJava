@@ -4,4 +4,14 @@ public class exercicio41 {
             System.out.println("Array vazio ou nulo.");
             return;
         }
+        int pares = 0;
+        int impares = 0;
+
+        for (int numero : numeros) {
+            if (numero % 2 == 0) {
+                pares++;
+            } else {
+                impares++;
+            }
+        }
 }
