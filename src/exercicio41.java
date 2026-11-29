@@ -17,4 +17,8 @@ public class exercicio41 {
         System.out.println("Pares: " + pares);
         System.out.println("Ímpares: " + impares);
     }
+
+    public static void main(String[] args) {
+
+    }
 }
