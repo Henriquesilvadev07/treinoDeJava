@@ -19,6 +19,7 @@ public class exercicio41 {
     }
 
     public static void main(String[] args) {
-
+        int[] valores = {3, 8, 12, 5, 19, 24, 7, 10};
+        contar(valores);
     }
 }
