@@ -8,5 +8,12 @@ public class exercicio42 {
 
     public static void main(String[] args) {
 
+        int ano = 2026;
+        if (ehBissexto(ano)) {
+            System.out.println(ano + " é um ano bissexto.");
+        } else {
+            System.out.println(ano + " não é um ano bissexto.");
+        }
+
     }
 }
