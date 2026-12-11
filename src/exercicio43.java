@@ -11,6 +11,7 @@ public class exercicio43 {
     }
 
     public static void main(String[] args) {
-
+        int segundos = 3725;
+        System.out.println(segundos + " segundos equivalem a: " + formatarSegundos(segundos));
     }
 }
