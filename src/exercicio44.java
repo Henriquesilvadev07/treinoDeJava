@@ -15,4 +15,8 @@ public class exercicio44 {
         }
         return "Obesidade";
     }
+
+    public static void main(String[] args) {
+
+    }
 }
