@@ -5,4 +5,14 @@ public class exercicio44 {
         }
         return pesoKg / (alturaMetros * alturaMetros);
     }
+    public static String classificar(double imc) {
+        if (imc < 18.5) {
+            return "Abaixo do peso";
+        } else if (imc < 25.0) {
+            return "Peso normal";
+        } else if (imc < 30.0) {
+            return "Sobrepeso";
+        }
+        return "Obesidade";
+    }
 }
