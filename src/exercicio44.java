@@ -17,6 +17,7 @@ public class exercicio44 {
     }
 
     public static void main(String[] args) {
-
+        double imc = calcular(75.0, 1.78);
+        System.out.printf("IMC: %.2f - Classificação: %s%n", imc, classificar(imc));
     }
 }
