@@ -15,4 +15,7 @@ public class exercicio45 {
                 maior = numero;
             }
         }
+        System.out.println("Menor número: " + menor);
+        System.out.println("Maior número: " + maior);
+    }
 }
