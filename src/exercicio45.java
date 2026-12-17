@@ -4,4 +4,15 @@ public class exercicio45 {
             System.out.println("Array vazio ou nulo.");
             return;
         }
+        int menor = numeros[0];
+        int maior = numeros[0];
+
+        for (int numero : numeros) {
+            if (numero < menor) {
+                menor = numero;
+            }
+            if (numero > maior) {
+                maior = numero;
+            }
+        }
 }
