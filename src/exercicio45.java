@@ -18,4 +18,8 @@ public class exercicio45 {
         System.out.println("Menor número: " + menor);
         System.out.println("Maior número: " + maior);
     }
+
+    public static void main(String[] args) {
+
+    }
 }
