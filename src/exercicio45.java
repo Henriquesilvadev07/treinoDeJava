@@ -20,6 +20,7 @@ public class exercicio45 {
     }
 
     public static void main(String[] args) {
-
+        int[] valores = {14, -3, 42, 8, 27, 0, 19};
+        exibirExtremos(valores);
     }
 }
