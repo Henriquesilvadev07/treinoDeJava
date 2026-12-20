@@ -3,4 +3,13 @@ public class exercicio46 {
         if (texto == null || texto.isEmpty()) {
             return 0;
         }
+        int total = 0;
+        String minusculo = texto.toLowerCase();
+
+        for (int i = 0; i < minusculo.length(); i++) {
+            char c = minusculo.charAt(i);
+            if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u') {
+                total++;
+            }
+        }
 }
