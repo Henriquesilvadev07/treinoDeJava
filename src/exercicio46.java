@@ -16,6 +16,7 @@ public class exercicio46 {
     }
 
     public static void main(String[] args) {
-
+        String frase = "Java todo dia";
+        System.out.println("Total de vogais em \"" + frase + "\": " + contar(frase));
     }
 }
