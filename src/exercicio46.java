@@ -12,4 +12,6 @@ public class exercicio46 {
                 total++;
             }
         }
+        return total;
+    }
 }
