@@ -14,4 +14,8 @@ public class exercicio46 {
         }
         return total;
     }
+
+    public static void main(String[] args) {
+
+    }
 }
